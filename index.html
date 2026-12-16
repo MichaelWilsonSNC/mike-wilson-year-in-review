@@ -257,10 +257,11 @@ section h2.in::after{transform:scaleX(1)}
 .roller{position:relative;overflow:hidden;
   background:radial-gradient(480px 260px at 50% -20%,rgba(242,176,74,.35),transparent 65%),
   linear-gradient(160deg,#20523c,var(--green) 60%,#123324)}
-.d20{width:112px;height:112px;margin:14px auto 6px;display:grid;place-items:center;color:#3a2703;
-  font-size:2.7rem;filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));
-  background:linear-gradient(145deg,#ffd98a,var(--gold-soft) 45%,#b45309);
-  clip-path:polygon(50% 0%,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%)}
+.d20{position:relative;width:140px;height:140px;margin:14px auto 6px;display:grid;place-items:center;color:#3a2703;
+  font-size:2.45rem;filter:drop-shadow(0 14px 22px rgba(0,0,0,.4))}
+.d20 svg{position:absolute;inset:0;width:100%;height:100%}
+.d20-num{position:relative;z-index:1;line-height:1;transform:translateY(-2px)}
+.d20-num.under{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:3px}
 .d20.rolling{animation:tumble2 .34s linear infinite}
 @keyframes tumble2{0%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.14)}100%{transform:rotate(360deg) scale(1)}}
 .d20.pop{animation:pop .55s cubic-bezier(.2,1.6,.4,1)}
@@ -592,7 +593,39 @@ footer .motto span{color:var(--crimson)}
         <h2>Roll for a Thankful</h2>
         <p>Megan and I try to name a thankful every morning. Here are twenty of mine.
           Roll the d20 to get one of them.</p>
-        <div class="d20" id="d20">20</div>
+        <div class="d20" id="d20">
+          <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="d20Face" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffe6ab"/><stop offset="1" stop-color="#f6bd55"/>
+              </linearGradient>
+            </defs>
+            <g stroke="rgba(90,52,2,.55)" stroke-width="2" stroke-linejoin="round">
+              <!-- corner faces, shaded away from the light -->
+              <polygon points="100,6 19,53 100,51" fill="#f9cd72"/>
+              <polygon points="100,6 100,51 181,53" fill="#f2b04a"/>
+              <polygon points="19,53 19,147 57,125" fill="#e39a2e"/>
+              <polygon points="181,53 181,147 143,125" fill="#d98a1f"/>
+              <polygon points="19,147 100,194 57,125" fill="#c97a14"/>
+              <polygon points="100,194 181,147 143,125" fill="#b96f10"/>
+              <!-- faces sharing an edge with the top face -->
+              <polygon points="100,51 57,125 19,53" fill="#f6bd55"/>
+              <polygon points="100,51 181,53 143,125" fill="#eda63c"/>
+              <polygon points="57,125 143,125 100,194" fill="#dd8f22"/>
+              <!-- the top face -->
+              <polygon points="100,51 57,125 143,125" fill="url(#d20Face)"/>
+            </g>
+            <polygon points="100,6 181,53 181,147 100,194 19,147 19,53" fill="none"
+              stroke="#7c4a03" stroke-width="3.5" stroke-linejoin="round"/>
+            <g font-family="Georgia,'Times New Roman',serif" font-size="19" font-weight="700"
+               fill="#5b3803" opacity=".55" text-anchor="middle" dominant-baseline="central">
+              <text x="59" y="76" transform="rotate(-60 59 76)">8</text>
+              <text x="141" y="76" transform="rotate(60 141 76)">14</text>
+              <text x="100" y="148" transform="rotate(180 100 148)">2</text>
+            </g>
+          </svg>
+          <span class="d20-num" id="d20Num">20</span>
+        </div>
         <p id="rollResult">Go ahead, press the button.</p>
         <button class="btn gold" id="rollBtn">Roll the d20</button>
         <button class="btn" id="cheatBtn" aria-haspopup="dialog" aria-controls="cheatSheet">Cheat sheet</button>
@@ -682,29 +715,32 @@ document.addEventListener('click',e=>{
 document.getElementById('lbClose').addEventListener('click',()=>lb.classList.remove('open'));
 lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open');});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open');});
+/* Ordered by increasing thankfulness, with 1 and 20 fixed as the endpoints:
+   small everyday pleasures first, then places and experiences, then body and
+   livelihood, then support and the closest people, just under Megan. */
 const thankfuls=[
   "CRITICAL FAILURE! I guess I'm thankful for the new perspective I've gained along my cancer journey.",
-  "Clean water comes out of a tap in my house. Most of human history would find that miraculous, because it is.",
-  "Coffee. It's my morning bookmark: morning's done, work begins. A tiny ritual that tells the day where it starts.",
-  "A shower can reset my whole head. Hot water, five minutes, brain rebooted.",
-  "CC. She's about 15, and she can hear her food bag shake from a dead sleep.",
-  "The people in my corner — family, friends, and everyone who checks in. That combination matters.",
-  "Gilda's Club. Nobody should face cancer alone, and there is a whole building full of people who mean it.",
-  "Wednesday D&D with Megan, Aric, and Voni. I get to be Ms. Froggerthsby for a few hours.",
-  "My dad and my brother. Hanging out and reminiscing is my favorite family activity, and my brother says the silliest things.",
-  "My job is flexible and lets me unplug when I need to. I know how lucky that is.",
-  "Laughter. Dropout, Dimension 20, Smosh, Jet Lag. A good day is a day I laugh.",
-  "Botanical gardens and a free zoo, right here near home. Peaceful places I can just go to.",
-  "That Megan and I got to go back to Hawaii this year, just because we wanted to.",
-  "Building things. Watching an idea turn into a real product in record time still feels like magic.",
   "Good pizza close to home. Ian's and Glass Nickel both make me happy.",
-  "The body heals. Cuts close, sleep repairs things, and it keeps doing quiet repair work I never have to think about.",
-  "Memory. I can still stand on that beach in Hawaii in my head whenever I want.",
-  "Hidden gems. A crane foundation, a weird art place in the Dells, a garden I hadn't found yet. Wisconsin keeps surprising me.",
+  "Coffee. It's my morning bookmark: morning's done, work begins. A tiny ritual that tells the day where it starts.",
   "Video games, right there whenever I need them. No planning, no going anywhere — just pick one up, disappear into another world for a while, and put it down when I'm done.",
+  "A shower can reset my whole head. Hot water, five minutes, brain rebooted.",
+  "Hidden gems. A crane foundation, a weird art place in the Dells, a garden I hadn't found yet. Wisconsin keeps surprising me.",
+  "Botanical gardens and a free zoo, right here near home. Peaceful places I can just go to.",
+  "Clean water comes out of a tap in my house. Most of human history would find that miraculous, because it is.",
+  "Building things. Watching an idea turn into a real product in record time still feels like magic.",
+  "That Megan and I got to go back to Hawaii this year, just because we wanted to.",
+  "Laughter. Dropout, Dimension 20, Smosh, Jet Lag. A good day is a day I laugh.",
+  "Memory. I can still stand on that beach in Hawaii in my head whenever I want.",
+  "The body heals. Cuts close, sleep repairs things, and it keeps doing quiet repair work I never have to think about.",
+  "My job is flexible and lets me unplug when I need to. I know how lucky that is.",
+  "Wednesday D&D with Megan, Aric, and Voni. I get to be Ms. Froggerthsby for a few hours.",
+  "CC. She's about 15, and she can hear her food bag shake from a dead sleep.",
+  "Gilda's Club. Nobody should face cancer alone, and there is a whole building full of people who mean it.",
+  "My dad and my brother. Hanging out and reminiscing is my favorite family activity, and my brother says the silliest things.",
+  "The people in my corner — family, friends, and everyone who checks in. That combination matters.",
   "Megan. Obviously. She is my everything, and starting the day with her is the whole ballgame. That's the natural 20."
 ];
-const d20=document.getElementById('d20'),result=document.getElementById('rollResult');
+const d20=document.getElementById('d20'),d20Num=document.getElementById('d20Num'),result=document.getElementById('rollResult');
 const cheatList=document.getElementById('cheatList');
 thankfuls.forEach(t=>{const li=document.createElement('li');li.textContent=t;cheatList.appendChild(li);});
 const cheatSheet=document.getElementById('cheatSheet'),cheatBtn=document.getElementById('cheatBtn'),
@@ -730,10 +766,12 @@ let rolling=false;
 document.getElementById('rollBtn').addEventListener('click',()=>{
   if(rolling)return; rolling=true;
   d20.classList.add('rolling');
+  d20Num.classList.remove('under');
   result.textContent='Rolling…';
-  let n=0;const iv=setInterval(()=>{d20.textContent=1+Math.floor(Math.random()*20);if(++n>14){
+  let n=0;const iv=setInterval(()=>{d20Num.textContent=1+Math.floor(Math.random()*20);if(++n>14){
     clearInterval(iv);d20.classList.remove('rolling');rolling=false;
-    const roll=1+Math.floor(Math.random()*20);d20.textContent=roll;
+    const roll=1+Math.floor(Math.random()*20);d20Num.textContent=roll;
+    d20Num.classList.toggle('under',roll===6||roll===9);
     const tag=roll===20?'Natural 20! ':roll===1?'Natural 1! ':'';
     result.textContent=tag+'#'+roll+': '+thankfuls[roll-1];
     [...cheatList.children].forEach((li,i)=>li.classList.toggle('hit',i===roll-1));
