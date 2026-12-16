@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mike Wilson: 2026 Year in Review — Joy and Perseverance</title>
+<meta name="description" content="The fun parts of Mike Wilson's 2026.">
+<style>
+:root{
+  --paper:#FAF7F2; --ink:#22312a; --green:#1B4332; --green2:#2d6a4f;
+  --crimson:#C5050C; --gold:#D97706; --card:#fffdf8; --line:#e7ddcb;
+  --muted:#66736b; --shadow:0 10px 30px rgba(27,67,50,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:ui-sans-system,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.55}
+h1,h2,h3{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;line-height:1.15;color:var(--green)}
+a{color:var(--crimson);font-weight:600}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.92);
+  backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px;gap:12px}
+.brand{font-family:Georgia,serif;font-weight:700;color:var(--green)}
+.brand span{color:var(--crimson)}
+button{font:inherit;cursor:pointer}
+.btn{background:var(--green);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:700}
+.btn:hover{background:var(--green2)}
+a.btn{text-decoration:none;display:inline-block}
+section,.roller{scroll-margin-top:76px}
+.btn.gold{background:var(--gold)}
+.hero{padding:64px 0 40px;text-align:center}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--gold)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:.25em 0 .15em}
+.dedication{font-family:Georgia,serif;font-style:italic;font-size:clamp(1.15rem,2.6vw,1.5rem);color:var(--crimson);margin:0 0 18px}
+.hero p.lede{max-width:680px;margin:0 auto 14px;font-size:1.08rem}
+.motto{font-family:Georgia,serif;font-size:1.6rem;font-weight:700;color:var(--green);margin:22px 0 6px}
+.motto span{color:var(--crimson)}
+.hardnote{max-width:620px;margin:18px auto 0;padding:14px 18px;border-left:4px solid var(--gold);
+  background:#fff8ec;border-radius:0 12px 12px 0;text-align:left}
+.hero .actions{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.drawer{display:none;margin:26px auto 0;max-width:860px;background:var(--card);border:1px solid var(--line);
+  border-radius:18px;box-shadow:var(--shadow);padding:22px;text-align:left}
+.drawer.open{display:block}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:14px}
+.stat{background:#f3efe4;border-radius:14px;padding:16px;text-align:center}
+.stat b{display:block;font-family:Georgia,serif;font-size:1.7rem;color:var(--green)}
+.stat small{color:var(--muted);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.7rem}
+section{padding:44px 0 8px}
+section h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 6px}
+.section-sub{color:var(--muted);max-width:700px;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.when{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.card h3{margin:0;font-size:1.25rem}
+.card p{margin:0;color:#3d4a42}
+.card .foot{margin-top:auto;padding-top:8px}
+.mega{grid-column:1/-1}
+.mega .ph{aspect-ratio:21/9}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:6px}
+.day{background:#f7f3e8;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.day-ph{aspect-ratio:4/3;width:100%;margin-bottom:.5rem;border-radius:8px}
+  .day b{display:block;color:var(--green);font-size:.82rem;letter-spacing:.05em;text-transform:uppercase;margin-bottom:4px}
+.day span{color:#3d4a42;font-size:.95rem}
+
+.ph{aspect-ratio:16/9;border:0;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  background:repeating-linear-gradient(45deg,#efe7d6,#efe7d6 14px,#f7f1e2 14px,#f7f1e2 28px);
+  color:var(--green);padding:16px;text-align:center}
+.ph .cam{font-size:1.6rem}
+.ph b{font-family:Georgia,serif}
+.ph small{color:var(--muted);font-size:.72rem;word-break:break-all}
+.ph:hover{filter:brightness(.98)}
+.ph{position:relative;overflow:hidden}
+.ph img.ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.roller{margin:44px auto 8px;max-width:760px;background:var(--green);color:#f4efe2;border-radius:22px;
+  padding:30px;text-align:center;box-shadow:var(--shadow)}
+.roller h2{color:#fff;margin-top:0}
+.d20{font-family:Georgia,serif;font-size:3rem;font-weight:700;color:var(--gold);min-height:1.2em}
+#rollResult{font-family:Georgia,serif;font-style:italic;font-size:1.15rem;min-height:1.6em}
+.d20.rolling{animation:tumble .12s linear infinite}
+@keyframes tumble{0%{transform:rotate(-8deg) scale(1)}50%{transform:rotate(8deg) scale(1.12)}100%{transform:rotate(-8deg) scale(1)}}
+.cheat{display:none;margin-top:22px;text-align:left;background:rgba(250,247,242,.08);border:1px solid rgba(250,247,242,.25);border-radius:14px;padding:18px 22px}
+.cheat.open{display:block}
+.cheat ol{margin:0;padding-left:1.4em}
+.cheat li{margin:8px 0}
+.cheat li.hit{color:#ffd98a;font-weight:700}
+.roller .btn{margin:4px}
+footer{padding:56px 0 70px;text-align:center;color:var(--muted)}
+footer .motto{font-size:1.3rem}
+.lightbox{display:none;position:fixed;inset:0;background:rgba(20,32,26,.86);z-index:50;
+  align-items:center;justify-content:center;padding:24px}
+.lightbox.open{display:flex}
+.lightbox .box{background:var(--paper);border-radius:18px;max-width:640px;width:100%;padding:28px;text-align:center}
+.lightbox img{max-width:100%;border-radius:12px}
+.close{float:right;background:none;border:0;font-size:1.4rem;color:var(--green)}
+@media (max-width:560px){.hero{padding-top:42px}.grid{grid-template-columns:1fr}}
+
+
+/* ===== synced wow layer (from approved Space preview) ===== */
+html,body{overflow-x:clip}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;z-index:60;
+  background:linear-gradient(90deg,var(--crimson),var(--gold),var(--green2))}
+.ph{padding:0;background:#e9e2d0;cursor:zoom-in}
+.ph img.ph-img{object-position:var(--fx,50%) var(--fy,50%);
+  transform-origin:var(--fx,50%) var(--fy,50%);transition:transform .7s ease}
+.card:hover .ph-img,.day:hover .ph-img{transform:scale(1.08)}
+.mega .ph-img{animation:kenburns 22s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-1.5%,-2%)}}
+.card{position:relative;transition:box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
+.card::after{content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;opacity:0;
+  transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.28),transparent 60%)}
+.card:hover::after{opacity:1}
+.card:hover{box-shadow:0 24px 48px rgba(27,67,50,.22)}
+.day{transition:transform .3s ease,box-shadow .3s ease}
+.day:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(27,67,50,.18)}
+.reveal{filter:blur(9px);transform:translateY(30px)}
+.reveal.in{filter:blur(0);transform:none;
+  transition:filter .7s ease,transform .7s cubic-bezier(.2,.9,.3,1.15)}
+.btn{transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 12px 24px rgba(0,0,0,.28)}
+/* hero */
+.hero{position:relative;width:100vw;margin-left:calc(50% - 50vw);margin-top:0;
+  padding:72px 20px 0;text-align:center;color:#f4efe2;overflow:hidden;
+  background:radial-gradient(900px 480px at 50% -10%,#2d6a4f 0%,var(--green) 55%,#10291d 100%)}
+.hero-inner{position:relative;z-index:2;max-width:680px;margin:0 auto;padding-bottom:44px}
+.hero h1{color:#fff}
+.hero .eyebrow{color:#f0b429}
+.hero .dedication{color:#ffb3ab}
+.hero p.lede{color:#e8e2d2}
+.hero .motto{color:#fff}
+.hero .motto span{color:#f0b429}
+.motto-pop{cursor:pointer}
+.hero .drawer{color:var(--ink)}
+.hero-inner>*{animation:rise .8s cubic-bezier(.2,.9,.3,1.1) both}
+.hero-inner>*:nth-child(1){animation-delay:.05s}.hero-inner>*:nth-child(2){animation-delay:.15s}
+.hero-inner>*:nth-child(3){animation-delay:.28s}.hero-inner>*:nth-child(4){animation-delay:.4s}
+.hero-inner>*:nth-child(5){animation-delay:.52s}.hero-inner>*:nth-child(6){animation-delay:.64s}
+.hero-inner>*:nth-child(7){animation-delay:.64s}
+@keyframes rise{from{opacity:0;transform:translateY(26px);filter:blur(6px)}to{opacity:1;transform:none;filter:blur(0)}}
+.hero-pols{position:absolute;inset:0;z-index:1;pointer-events:none}
+.polaroid{position:absolute;width:168px;margin:0;background:#fffdf8;padding:8px 8px 6px;
+  border-radius:6px;box-shadow:0 18px 38px rgba(0,0,0,.4);pointer-events:auto}
+.polaroid img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:3px;
+  object-position:var(--fx,50%) var(--fy,50%)}
+.polaroid figcaption{font-family:Georgia,serif;font-style:italic;font-size:.82rem;color:var(--green);
+  text-align:center;padding:6px 2px 2px}
+.pol-l1{left:3.5%;top:64px;transform:rotate(-6deg)}
+.pol-l2{left:7%;top:330px;transform:rotate(4deg)}
+.pol-r1{right:3.5%;top:84px;transform:rotate(5deg)}
+.pol-r2{right:7%;top:350px;transform:rotate(-4deg)}
+.polaroid{animation:floaty 6s ease-in-out infinite}
+.pol-l2{animation-delay:-1.5s}.pol-r1{animation-delay:-3s}.pol-r2{animation-delay:-4.5s}
+@keyframes floaty{0%,100%{margin-top:0}50%{margin-top:-12px}}
+.marquee{position:relative;z-index:2;border-top:1px solid rgba(244,239,226,.25);
+  padding:14px 0;overflow:hidden;white-space:nowrap;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marquee-track{display:inline-block;animation:scrollx 42s linear infinite;
+  font-family:Georgia,serif;font-size:1.02rem;color:#f4efe2}
+.marquee-track span{margin:0 14px}
+.marquee .mq-dot{color:#f0b429;margin:0}
+@keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:1180px){
+  .hero-pols{position:static;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;
+    max-width:760px;margin:0 auto 30px;pointer-events:auto}
+  .polaroid{position:static;width:132px}
+  .hero{padding-top:52px}
+}
+@media (max-width:560px){.polaroid{width:calc(50% - 12px);max-width:150px}.hero{padding-top:42px}}
+/* golden d20 */
+.d20{display:inline-flex;align-items:center;justify-content:center;width:118px;height:118px;
+  margin:10px auto;color:#5b3a05;font-size:2.6rem;
+  background:radial-gradient(circle at 35% 30%,#ffe9a8,#f0b429 55%,#b97e06 100%);
+  clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%);
+  filter:drop-shadow(0 14px 22px rgba(0,0,0,.4));animation:floaty 4.5s ease-in-out infinite}
+.d20.rolling{animation:tumble .45s linear infinite}
+@keyframes tumble{0%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.14)}100%{transform:rotate(360deg) scale(1)}}
+.d20.pop{animation:diepop .55s cubic-bezier(.2,1.6,.4,1)}
+@keyframes diepop{0%{transform:scale(.55) rotate(-14deg)}70%{transform:scale(1.22) rotate(5deg)}100%{transform:scale(1)}}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:80}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{filter:none;transform:none}
+  .marquee-track{animation:none!important}
+}
+@keyframes bob{0%,100%{transform:translateY(0);opacity:.9}50%{transform:translateY(8px);opacity:.5}}.scroll-cue{display:block;text-align:center;color:#fff;opacity:.9;animation:bob 1.8s ease-in-out infinite;font-size:1.4rem;text-decoration:none;margin-top:18px}@media(prefers-reduced-motion:reduce){.scroll-cue{animation:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="top"><div class="wrap">
+  <div class="brand">Mike Wilson <span>· 2026</span></div>
+  <button class="btn" id="statsBtn" aria-expanded="false">2026 Side Quests &amp; Stats</button>
+</div></header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="hero-pols" aria-hidden="false">
+      <figure class="polaroid pol-l1" data-parallax="14"><img src="./assets/images/travel-oahu.jpg" alt="Mike and Megan at sunset in Waikiki" style="--fx:60%;--fy:42%"><figcaption>Waikiki sunset</figcaption></figure>
+      <figure class="polaroid pol-l2" data-parallax="26"><img src="./assets/images/home-havens.jpg" alt="Mike holding cats at Havens Petting Farm" style="--fx:42%;--fy:22%"><figcaption>Havens farm</figcaption></figure>
+      <figure class="polaroid pol-r1" data-parallax="20"><img src="./assets/images/advocacy-volleyball.jpg" alt="Mike as honorary captain at the UW volleyball game" style="--fx:12%;--fy:62%"><figcaption>Honorary captain</figcaption></figure>
+      <figure class="polaroid pol-r2" data-parallax="32"><img src="./assets/images/nerd-dnd.jpg" alt="Ms. Froggerthsby, Mike's D&amp;D character" style="--fx:52%;--fy:18%"><figcaption>Ms. Froggerthsby</figcaption></figure>
+    </div>
+    <div class="hero-inner">
+    <h1>Mike Wilson's<br>Year In Review</h1>
+    <p class="lede">A look back at my 2026: talks I gave, trips Megan and I took, Wednesday D&amp;D, and a lot of good days around Madison.</p>
+    <div class="motto motto-pop" title="Psst — click me">Joy and <span>Perseverance</span></div>
+    <div class="actions">
+      <a class="btn gold" href="#roller">Roll for a thankful</a>
+      <a class="btn" href="#advocacy">See the year</a>
+    </div><a class="scroll-cue" href="#advocacy" aria-label="Scroll down">⌄</a>
+    <div class="drawer" id="statsDrawer" aria-hidden="true">
+      <h3 style="margin-top:0">2026 Side Quests &amp; Stats</h3>
+      <p style="margin:0;color:var(--muted)">A few numbers from the year.</p>
+      <div class="stats">
+        <div class="stat"><b>2</b><small>ctDNA talks with Dr. Ma</small></div>
+        <div class="stat"><b>38</b><small>years old as of Dec 12</small></div>
+        <div class="stat"><b>Wed</b><small>D&amp;D night, every week</small></div>
+        <div class="stat"><b>8</b><small>trips &amp; outings below</small></div>
+        <div class="stat"><b>$128.5k+</b><small>raised at Gilda's Run/Walk</small></div>
+        <div class="stat"><b>15</b><small>years with CC</small></div>
+      </div>
+    </div>
+    </div>
+    <div class="marquee" aria-label="Highlights of the year"><div class="marquee-track"><span>Two ctDNA talks with Dr. Ma</span><span class="mq-dot" aria-hidden="true">✦</span><span>Back to Oahu</span><span class="mq-dot" aria-hidden="true">✦</span><span>Honorary captain</span><span class="mq-dot" aria-hidden="true">✦</span><span>Gilda's Run/Walk — $128.5k+ raised</span><span class="mq-dot" aria-hidden="true">✦</span><span>Philly &amp; the Delaware Coast</span><span class="mq-dot" aria-hidden="true">✦</span><span>Wednesday D&amp;D</span><span class="mq-dot" aria-hidden="true">✦</span><span>Capybaras in Belvidere</span><span class="mq-dot" aria-hidden="true">✦</span><span>Wizard Quest</span><span class="mq-dot" aria-hidden="true">✦</span><span>Rally Madison's first season</span><span class="mq-dot" aria-hidden="true">✦</span><span>In the State Journal</span><span class="mq-dot" aria-hidden="true">✦</span><span>House on the Rock</span><span class="mq-dot" aria-hidden="true">✦</span><span>Flamingos &amp; fireworks</span><span class="mq-dot" aria-hidden="true">✦</span><span aria-hidden="true" class="mq-clone"><span>Two ctDNA talks with Dr. Ma</span><span class="mq-dot" aria-hidden="true">✦</span><span>Back to Oahu</span><span class="mq-dot" aria-hidden="true">✦</span><span>Honorary captain</span><span class="mq-dot" aria-hidden="true">✦</span><span>Gilda's Run/Walk — $128.5k+ raised</span><span class="mq-dot" aria-hidden="true">✦</span><span>Philly &amp; the Delaware Coast</span><span class="mq-dot" aria-hidden="true">✦</span><span>Wednesday D&amp;D</span><span class="mq-dot" aria-hidden="true">✦</span><span>Capybaras in Belvidere</span><span class="mq-dot" aria-hidden="true">✦</span><span>Wizard Quest</span><span class="mq-dot" aria-hidden="true">✦</span><span>Rally Madison's first season</span><span class="mq-dot" aria-hidden="true">✦</span><span>In the State Journal</span><span class="mq-dot" aria-hidden="true">✦</span><span>House on the Rock</span><span class="mq-dot" aria-hidden="true">✦</span><span>Flamingos &amp; fireworks</span><span class="mq-dot" aria-hidden="true">✦</span></span></div></div>
+  </div>
+
+  <section id="advocacy">
+    <h2>Talks and Community Stuff</h2>
+    <p class="section-sub">I gave several talks this year about melanoma and ctDNA testing. Sharing my experience seems to help people, and I've been glad to do it.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/advocacy-gildas-ctdna.jpg" data-label="PHOTO: Gilda's Club ctDNA talk (screenshot or promo graphic)" tabindex="0" role="button" aria-label="View photo: Gilda's Club ctDNA talk (screenshot or promo graphic)"><img class="ph-img" src="./assets/images/advocacy-gildas-ctdna.jpg" alt="Gilda's Club ctDNA talk (screenshot or promo graphic)" style="--fx:50%;--fy:50%"></div>
+        <div class="body"><div class="when">June 29, 2026 · Virtual</div>
+          <h3>“What is ctDNA?” at Gilda's Club</h3>
+          <p>Dr. Ma and I presented <em>What is ctDNA: How it Works &amp; What it Means</em>
+            for Gilda's Club Wisconsin. He explained the science and I shared
+            what the testing has been like as a patient.</p>
+          <div class="foot"></div></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/advocacy-mrf-ctdna.jpg" data-label="PHOTO: MRF Ask the Expert webinar screenshot" tabindex="0" role="button" aria-label="View photo: MRF Ask the Expert webinar screenshot"><img class="ph-img" src="./assets/images/advocacy-mrf-ctdna.jpg" alt="MRF Ask the Expert webinar screenshot" style="--fx:50%;--fy:50%"></div>
+        <div class="body"><div class="when">July 30, 2026 · Virtual</div>
+          <h3>MRF Ask the Expert</h3>
+          <p>Then we did it again for the Melanoma Research Foundation:
+            <em>The Evolving Role of ctDNA in Melanoma Treatment and Surveillance</em>.
+            It was their most-attended webinar of the year. I used an app I built
+            with a timeline and photos to tell my part.</p>
+          <div class="foot"><a href="https://www.youtube.com/watch?v=YeNqGVhDbOU" target="_blank" rel="noopener">Watch the recording →</a></div></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/advocacy-run-walk.jpg" data-label="PHOTO: Gilda's Run/Walk, Oct 4" tabindex="0" role="button" aria-label="View photo: Gilda's Run/Walk, Oct 4"><img class="ph-img" src="./assets/images/advocacy-run-walk.jpg" alt="Gilda's Run/Walk, Oct 4" style="--fx:45%;--fy:30%"></div>
+        <div class="body"><div class="when">October 4, 2026 · Middleton</div>
+          <h3>Gilda's Run/Walk</h3>
+          <p>I walked it. The day raised over $128,500 for Gilda's Club, which has
+            been a big help to me, so this one felt personal.</p>
+          <div class="foot"></div></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/advocacy-volleyball.jpg" data-label="PHOTO: UW volleyball honorary captain ball toss, Nov 5" tabindex="0" role="button" aria-label="View photo: UW volleyball honorary captain ball toss, Nov 5"><img class="ph-img" src="./assets/images/advocacy-volleyball.jpg" alt="UW volleyball honorary captain ball toss, Nov 5" style="--fx:35%;--fy:68%"></div>
+        <div class="body"><div class="when">November 5, 2026 · UW Field House</div>
+          <h3>Honorary Captain</h3>
+          <p>I did the honorary first serve at a Wisconsin volleyball game, with
+            Dr. Ma tossing me the ball. I even got a photo with Governor Evers.
+            It was a lot of fun.</p>
+          <div class="foot"></div></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/advocacy-gildas-talk.jpg" data-label="PHOTO: Speaking at Gilda's Club, Nov 12" tabindex="0" role="button" aria-label="View photo: Speaking at Gilda's Club, Nov 12"><img class="ph-img" src="./assets/images/advocacy-gildas-talk.jpg" alt="Speaking at Gilda's Club, Nov 12" style="--fx:52%;--fy:6%"></div>
+        <div class="body"><div class="when">November 12, 2026 · Gilda's Club</div>
+          <h3>Speaking at Gilda's</h3>
+          <p>I spoke about what Gilda's Club has meant to me since I joined, and
+            wrote a testimonial for their year-end appeal. Their whole thing is
+            that nobody should face cancer alone. From experience: they mean it.</p>
+          <div class="foot"></div></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/advocacy-state-journal.jpg" data-label="PHOTO: Wisconsin State Journal article / photo shoot" tabindex="0" role="button" aria-label="View photo: Wisconsin State Journal article / photo shoot"><img class="ph-img" src="./assets/images/advocacy-state-journal.jpg" alt="Wisconsin State Journal article / photo shoot" style="--fx:70%;--fy:22%"></div>
+        <div class="body"><div class="when">November 30, 2026 · In print</div>
+          <h3>In the State Journal</h3>
+          <p>The State Journal wrote about new melanoma treatments at UW Health,
+            and I shared my experience as a patient. I'm glad I could be part of it.</p>
+          <div class="foot"><a href="https://madison.com/news/local/business/health-care/article_1312f369-fc4a-4e7c-b4a1-37681c1f032b.html" target="_blank" rel="noopener">“New melanoma treatments at UW Health offer hope for patients” →</a></div></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/advocacy-kandu.jpg" data-label="PHOTO: Family dressed as gangsters, KANDU Speakeasy fundraiser" tabindex="0" role="button" aria-label="View photo: Family dressed as gangsters, KANDU Speakeasy fundraiser"><img class="ph-img" src="./assets/images/advocacy-kandu.jpg" alt="Family dressed as gangsters, KANDU Speakeasy fundraiser" style="--fx:62%;--fy:35%"></div>
+        <div class="body"><div class="when">June 5, 2026 · Milton</div>
+          <h3>KANDU Speakeasy</h3>
+          <p>We went to KANDU's Grapes &amp; Hops fundraiser, which was
+            speakeasy-themed this year. My family dressed up as gangsters.
+            We committed to the bit.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="travel">
+    <h2>Trips</h2>
+    <p class="section-sub">Trips Megan and I took this year.</p>
+    <div class="grid">
+      <article class="card mega">
+        <div class="ph" data-asset="./assets/images/travel-oahu.jpg" data-label="PHOTO: Mike &amp; Megan in Oahu" tabindex="0" role="button" aria-label="View photo: Mike &amp; Megan in Oahu"><img class="ph-img" src="./assets/images/travel-oahu.jpg" alt="Mike &amp; Megan in Oahu" style="--fx:55%;--fy:32%"></div>
+        <div class="body"><div class="when">Late Feb – Mar 2026 · Oahu, Hawaii</div>
+          <h3>Back to Oahu</h3>
+          <p>Our second Hawaii trip. The first one was for our engagement.
+            This one was just because we wanted to.</p>
+          <div class="days" data-days="oahu">
+            <div class="day"><b>Fri Feb 27</b><div class="ph day-ph" data-asset="./assets/images/travel-oahu-feb27-byodo.jpg" data-label="PHOTO: Fri Feb 27" tabindex="0" role="button" aria-label="View photo: Fri Feb 27"><img class="ph-img" src="./assets/images/travel-oahu-feb27-byodo.jpg" alt="Fri Feb 27" style="--fx:15%;--fy:60%"></div><span>Byodo-In Temple in the valley — koi pond, temple bell — then the windward coast and shave ice.</span></div>
+            <div class="day"><b>Sat Feb 28</b><div class="ph day-ph" data-asset="./assets/images/travel-oahu-feb28-waikiki.jpg" data-label="PHOTO: Sat Feb 28" tabindex="0" role="button" aria-label="View photo: Sat Feb 28"><img class="ph-img" src="./assets/images/travel-oahu-feb28-waikiki.jpg" alt="Sat Feb 28" style="--fx:30%;--fy:45%"></div><span>Out on a boat off Waikiki, towels around our necks, Honolulu skyline behind us.</span></div>
+            <div class="day"><b>Sun Mar 1</b><div class="ph day-ph" data-asset="./assets/images/travel-oahu-mar01-hoomaluhia.jpg" data-label="PHOTO: Sun Mar 1" tabindex="0" role="button" aria-label="View photo: Sun Mar 1"><img class="ph-img" src="./assets/images/travel-oahu-mar01-hoomaluhia.jpg" alt="Sun Mar 1" style="--fx:70%;--fy:52%"></div><span>Hoʻomaluhia Botanical Garden — banyan trees under the mountains — and the Pali Lookout.</span></div>
+            <div class="day"><b>Mon Mar 2</b><div class="ph day-ph" data-asset="./assets/images/travel-oahu-mar02-halona.jpg" data-label="PHOTO: Mon Mar 2" tabindex="0" role="button" aria-label="View photo: Mon Mar 2"><img class="ph-img" src="./assets/images/travel-oahu-mar02-halona.jpg" alt="Mon Mar 2" style="--fx:25%;--fy:42%"></div><span>Halona Cove and the Blowhole, Koko Crater garden, then a whale-watching boat off Waikiki. We saw a tail.</span></div>
+            <div class="day"><b>Tue Mar 3</b><div class="ph day-ph" data-asset="./assets/images/travel-oahu-mar03-beach.jpg" data-label="PHOTO: Tue Mar 3" tabindex="0" role="button" aria-label="View photo: Tue Mar 3"><img class="ph-img" src="./assets/images/travel-oahu-mar03-beach.jpg" alt="Tue Mar 3" style="--fx:50%;--fy:45%"></div><span>Sunset on Waikiki with everyone else who had the same idea.</span></div>
+            <div class="day"><b>Wed Mar 4</b><div class="ph day-ph" data-asset="./assets/images/travel-oahu-mar04-diamond-head.jpg" data-label="PHOTO: Wed Mar 4" tabindex="0" role="button" aria-label="View photo: Wed Mar 4"><img class="ph-img" src="./assets/images/travel-oahu-mar04-diamond-head.jpg" alt="Wed Mar 4" style="--fx:50%;--fy:45%"></div><span>Diamond Head at sunrise, then Waikiki and the tiki statue.</span></div>
+            <div class="day"><b>Thu Mar 5</b><div class="ph day-ph" data-asset="./assets/images/travel-oahu-mar05-pcc.jpg" data-label="PHOTO: Thu Mar 5" tabindex="0" role="button" aria-label="View photo: Thu Mar 5"><img class="ph-img" src="./assets/images/travel-oahu-mar05-pcc.jpg" alt="Thu Mar 5" style="--fx:30%;--fy:45%"></div><span>Polynesian Cultural Center in Laie, up on the North Shore.</span></div>
+            <div class="day"><b>Fri Mar 6</b><div class="ph day-ph" data-asset="./assets/images/travel-oahu-mar06-pearl-harbor.jpg" data-label="PHOTO: Fri Mar 6" tabindex="0" role="button" aria-label="View photo: Fri Mar 6"><img class="ph-img" src="./assets/images/travel-oahu-mar06-pearl-harbor.jpg" alt="Fri Mar 6" style="--fx:48%;--fy:60%"></div><span>Pearl Harbor and the USS Arizona Memorial, and golden hour at China Walls.</span></div>
+          </div></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/travel-minneapolis.jpg" data-label="PHOTO: Dropout improv show, Minneapolis, April" tabindex="0" role="button" aria-label="View photo: Dropout improv show, Minneapolis, April"><img class="ph-img" src="./assets/images/travel-minneapolis.jpg" alt="Dropout improv show, Minneapolis, April" style="--fx:55%;--fy:35%"></div>
+        <div class="body"><div class="when">April 2026 · Minneapolis</div>
+          <h3>Twin Cities for Dropout</h3>
+          <p>A weekend road trip to Minneapolis, mostly for the Dropout improv
+            show, plus some odds and ends around the city. I'm a big Dropout
+            fan, so this was a treat.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/travel-dells.jpg" data-label="PHOTO: Wizard Quest / Aquavia Lumina, Wisconsin Dells" tabindex="0" role="button" aria-label="View photo: Wizard Quest / Aquavia Lumina, Wisconsin Dells"><img class="ph-img" src="./assets/images/travel-dells.jpg" alt="Wizard Quest / Aquavia Lumina, Wisconsin Dells" style="--fx:45%;--fy:34%"></div>
+        <div class="body"><div class="when">May &amp; Nov 2026 · Wisconsin Dells</div>
+          <h3>Wizard Quest &amp; Aquavia Lumina</h3>
+          <p>We took our friend to Wizard Quest for the first time, and went
+            back in November for Aquavia Lumina, the night walk through the
+            canyon at Wilderness. Both strange in a good way.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/travel-cranes.jpg" data-label="PHOTO: International Crane Foundation, August" tabindex="0" role="button" aria-label="View photo: International Crane Foundation, August"><img class="ph-img" src="./assets/images/travel-cranes.jpg" alt="International Crane Foundation, August" style="--fx:55%;--fy:42%"></div>
+        <div class="body"><div class="when">August 2026 · Baraboo</div>
+          <h3>The Cranes</h3>
+          <p>We spent an afternoon at the International Crane Foundation. Quiet paths and very tall birds.</p></div>
+      </article>
+      <article class="card mega">
+        <div class="ph" data-asset="./assets/images/travel-delaware.jpg" data-label="PHOTO: Lewes / Rehoboth Beach boat or boardwalk, September" tabindex="0" role="button" aria-label="View photo: Lewes / Rehoboth Beach boat or boardwalk, September"><img class="ph-img" src="./assets/images/travel-delaware.jpg" alt="Lewes / Rehoboth Beach boat or boardwalk, September" style="--fx:20%;--fy:28%"></div>
+        <div class="body"><div class="when">September 2026 · Philadelphia &amp; Coastal Delaware</div>
+          <h3>Philly &amp; the Delaware Coast</h3>
+          <p>Philadelphia, then Lewes and Rehoboth Beach — boat rides, the
+            boardwalk, and seafood by the ocean.</p>
+          <div class="days" data-days="philly-delaware">
+            <div class="day"><b>Fri Sep 11</b><div class="ph day-ph" data-asset="./assets/images/travel-delaware-sep11-philly.jpg" data-label="PHOTO: Fri Sep 11" tabindex="0" role="button" aria-label="View photo: Fri Sep 11"><img class="ph-img" src="./assets/images/travel-delaware-sep11-philly.jpg" alt="Fri Sep 11" style="--fx:82%;--fy:38%"></div><span>Philadelphia — Independence Hall and Old City.</span></div>
+            <div class="day"><b>Sat Sep 12</b><div class="ph day-ph" data-asset="./assets/images/travel-delaware-sep12-lewes.jpg" data-label="PHOTO: Sat Sep 12" tabindex="0" role="button" aria-label="View photo: Sat Sep 12"><img class="ph-img" src="./assets/images/travel-delaware-sep12-lewes.jpg" alt="Sat Sep 12" style="--fx:14%;--fy:52%"></div><span>Lewes: ferry waterfront, a dolphin-watching boat on Delaware Bay, and a giant pretzel for dinner.</span></div>
+            <div class="day"><b>Sun Sep 13</b><div class="ph day-ph" data-asset="./assets/images/travel-delaware-sep13-rehoboth.jpg" data-label="PHOTO: Sun Sep 13" tabindex="0" role="button" aria-label="View photo: Sun Sep 13"><img class="ph-img" src="./assets/images/travel-delaware-sep13-rehoboth.jpg" alt="Sun Sep 13" style="--fx:38%;--fy:55%"></div><span>Rehoboth beach, Hopkins Farm Creamery ice cream, dinner together.</span></div>
+            <div class="day"><b>Mon Sep 14</b><div class="ph day-ph" data-asset="./assets/images/travel-delaware-sep14-cape-henlopen.jpg" data-label="PHOTO: Mon Sep 14" tabindex="0" role="button" aria-label="View photo: Mon Sep 14"><img class="ph-img" src="./assets/images/travel-delaware-sep14-cape-henlopen.jpg" alt="Mon Sep 14" style="--fx:50%;--fy:45%"></div><span>Cape Henlopen State Park, and Longwood Gardens on the way through.</span></div>
+          </div></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/travel-house-on-rock.jpg" data-label="PHOTO: House on the Rock, Spring Green" tabindex="0" role="button" aria-label="View photo: House on the Rock, Spring Green"><img class="ph-img" src="./assets/images/travel-house-on-rock.jpg" alt="House on the Rock, Spring Green" style="--fx:48%;--fy:20%"></div>
+        <div class="body"><div class="when">October 2026 · Spring Green</div>
+          <h3>House on the Rock</h3>
+          <p>A trip to Spring Green for House on the Rock. I love weird places
+            like this. We also made it to Mt. Horeb in the fall.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/travel-evermor.jpg" data-label="PHOTO: Dr. Evermor's Forevertron, Sauk County" tabindex="0" role="button" aria-label="View photo: Dr. Evermor's Forevertron, Sauk County"><img class="ph-img" src="./assets/images/travel-evermor.jpg" alt="Dr. Evermor's Forevertron, Sauk County" style="--fx:35%;--fy:42%"></div>
+        <div class="body"><div class="when">August 2026 · Sauk County</div>
+          <h3>Dr. Evermor's Forevertron</h3>
+          <p>We went to see Dr. Evermor's sculpture park off Highway 12 —
+            a 300-ton scrap-metal machine built to launch its inventor
+            into the heavens. Wisconsin weird at its best.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/travel-capybaras.jpg" data-label="PHOTO: Petting capybaras, Summerfield Zoo, Belvidere" tabindex="0" role="button" aria-label="View photo: Petting capybaras, Summerfield Zoo, Belvidere"><img class="ph-img" src="./assets/images/travel-capybaras.jpg" alt="Petting capybaras, Summerfield Zoo, Belvidere" style="--fx:65%;--fy:35%"></div>
+        <div class="body"><div class="when">October 2026 · Belvidere, Illinois</div>
+          <h3>Capybaras in Belvidere</h3>
+          <p>We drove down to Summerfield Zoo in Belvidere and got to pet
+            capybaras. They are exactly as chill as advertised.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="hometown">
+    <h2>Around Madison</h2>
+    <p class="section-sub">Some of my favorite places and activities around home.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-olbrich.jpg" data-label="PHOTO: Olbrich Botanical Gardens" tabindex="0" role="button" aria-label="View photo: Olbrich Botanical Gardens"><img class="ph-img" src="./assets/images/home-olbrich.jpg" alt="Olbrich Botanical Gardens" style="--fx:55%;--fy:30%"></div>
+        <div class="body"><div class="when">Feb &amp; summer · Olbrich</div>
+          <h3>Olbrich Gardens</h3>
+          <p>The tropical greenhouse in February and the gardens again in summer.
+            It's a peaceful place, and I always enjoy going.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-zoo.jpg" data-label="PHOTO: Henry Vilas Zoo" tabindex="0" role="button" aria-label="View photo: Henry Vilas Zoo"><img class="ph-img" src="./assets/images/home-zoo.jpg" alt="Henry Vilas Zoo" style="--fx:42%;--fy:40%"></div>
+        <div class="body"><div class="when">March · Henry Vilas Zoo</div>
+          <h3>Zoo Days</h3>
+          <p>I go every other month or so. It's free, and I love seeing the animals.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-havens.jpg" data-label="PHOTO: Havens Petting Farm, Blue Mounds" tabindex="0" role="button" aria-label="View photo: Havens Petting Farm, Blue Mounds"><img class="ph-img" src="./assets/images/home-havens.jpg" alt="Havens Petting Farm, Blue Mounds" style="--fx:42%;--fy:16%"></div>
+        <div class="body"><div class="when">2026 · Blue Mounds</div>
+          <h3>Havens Petting Farm</h3>
+          <p>Trips out to Havens Petting Farm in Blue Mounds. A perfect
+            weekend for me is finding a hidden gem like this one.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-rally.jpg" data-label="PHOTO: Rally Madison FC at Breese Stevens" tabindex="0" role="button" aria-label="View photo: Rally Madison FC at Breese Stevens"><img class="ph-img" src="./assets/images/home-rally.jpg" alt="Rally Madison FC at Breese Stevens" style="--fx:60%;--fy:50%"></div>
+        <div class="body"><div class="when">Summer · Breese Stevens Field</div>
+          <h3>Rally Madison FC</h3>
+          <p>This was Rally Madison's first season, and Megan and I had season
+            passes. Being there from the beginning of a new team was special.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-flamingos.jpg" data-label="PHOTO: Forward Madison Flamingos game with fireworks" tabindex="0" role="button" aria-label="View photo: Forward Madison Flamingos game with fireworks"><img class="ph-img" src="./assets/images/home-flamingos.jpg" alt="Forward Madison Flamingos game with fireworks" style="--fx:38%;--fy:55%"></div>
+        <div class="body"><div class="when">July 4, 2026 · Madison</div>
+          <h3>Flamingos &amp; Fireworks</h3>
+          <p>We made it to one Forward Madison Flamingos game this year —
+            the one with fireworks. Good vibes, no sports-religion stress.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-epicnic.jpg" data-label="PHOTO: Epicnic, Epic campus, Verona" tabindex="0" role="button" aria-label="View photo: Epicnic, Epic campus, Verona"><img class="ph-img" src="./assets/images/home-epicnic.jpg" alt="Epicnic, Epic campus, Verona" style="--fx:58%;--fy:26%"></div>
+        <div class="body"><div class="when">Summer 2026 · Verona</div>
+          <h3>Epicnic</h3>
+          <p>We went to Epicnic, Epic's huge company picnic in Verona.
+            Food tents, lawn games, a carousel — the campus goes all out.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-apt.jpg" data-label="PHOTO: American Players Theatre, Spring Green" tabindex="0" role="button" aria-label="View photo: American Players Theatre, Spring Green"><img class="ph-img" src="./assets/images/home-apt.jpg" alt="American Players Theatre, Spring Green" style="--fx:30%;--fy:40%"></div>
+        <div class="body"><div class="when">Summer 2026 · Spring Green</div>
+          <h3>American Players Theatre</h3>
+          <p>We saw The Matchmaker at American Players Theatre in Spring
+            Green — outdoor theatre in the woods above the Wisconsin River.
+            They won a Regional Theatre Tony this year, and you can see why.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-art-shows.jpg" data-label="PHOTO: Art show in Fitchburg or Mt. Horeb" tabindex="0" role="button" aria-label="View photo: Art show in Fitchburg or Mt. Horeb"><img class="ph-img" src="./assets/images/home-art-shows.jpg" alt="Art show in Fitchburg or Mt. Horeb" style="--fx:58%;--fy:55%"></div>
+        <div class="body"><div class="when">2026 · Fitchburg &amp; Mt. Horeb</div>
+          <h3>Art Shows</h3>
+          <p>We went to several art shows around Fitchburg and Mt. Horeb
+            this year. Wandering booths, finding things we didn't know
+            we needed.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-baraboo-zoo.jpg" data-label="PHOTO: Ochsner Park Zoo, Baraboo" tabindex="0" role="button" aria-label="View photo: Ochsner Park Zoo, Baraboo"><img class="ph-img" src="./assets/images/home-baraboo-zoo.jpg" alt="Ochsner Park Zoo, Baraboo" style="--fx:55%;--fy:30%"></div>
+        <div class="body"><div class="when">2026 · Baraboo</div>
+          <h3>Baraboo Zoo</h3>
+          <p>We went to Ochsner Park Zoo in Baraboo — small, free, and
+            turning 100 this year. Bears, wolves, otters, and owls.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/home-acrocats.jpg" data-label="PHOTO: Acrocats performing cats" tabindex="0" role="button" aria-label="View photo: Acrocats performing cats"><img class="ph-img" src="./assets/images/home-acrocats.jpg" alt="Acrocats performing cats" style="--fx:50%;--fy:45%"></div>
+        <div class="body"><div class="when">October 23, 2026 · Madison</div>
+          <h3>Acrocats</h3>
+          <p>We went to see the Acrocats — a troupe of performing cats.
+            They do tricks, mostly, and ignore instructions, also mostly.
+            As a cat person, I was in heaven.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="campaign">
+    <h2>D&amp;D and Silly Projects</h2>
+    <p class="section-sub">Games and a few silly projects.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="ph" data-asset="./assets/images/nerd-dnd.jpg" data-label="PHOTO: Ms. Froggerthsby art / character sheet / campaign table" tabindex="0" role="button" aria-label="View photo: Ms. Froggerthsby art / character sheet / campaign table"><img class="ph-img" src="./assets/images/nerd-dnd.jpg" alt="Ms. Froggerthsby art / character sheet / campaign table" style="--fx:52%;--fy:20%"></div>
+        <div class="body"><div class="when">Every Wednesday · D&amp;D</div>
+          <h3>Ms. Froggerthsby</h3>
+          <p>Weekly D&amp;D with Megan, Aric, and Voni. I play Ms. Froggerthsby,
+            a sassy old frog bard-monk. More chef than bard. No lute. She walks
+            slow and hits hard.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="perseverance"><h2>Perseverance</h2><div class="grid"><article class="card"><button class="ph" data-asset="./assets/images/perseverance.jpg" data-label="Mike in the infusion chair, thumbs up"><img class="ph-img" src="./assets/images/perseverance.jpg" alt="Mike in the infusion chair, thumbs up"></button><div class="body"><div class="when">December 2026</div><h3>Still Here</h3><p>Still Here. Back in the chair, Diet Coke on the table, thumbs up. Joy is half of it, Perseverance is the other. And I'm not done with either.</p></div></article></div></section>
+<div class="roller" id="roller">
+    <h2>Roll for a Thankful</h2>
+    <p>Megan and I try to name a thankful every morning. Here are twenty of mine.
+      Roll the d20 to get one of them.</p>
+    <div class="d20" id="d20" aria-live="polite">?</div>
+    <p id="rollResult">Go ahead, press the button.</p>
+    <button class="btn gold" id="rollBtn">Roll the d20</button>
+    <button class="btn" id="cheatBtn" aria-expanded="false">Cheat sheet</button>
+    <div class="cheat" id="cheatSheet" aria-hidden="true"><ol id="cheatList"></ol></div>
+  </div>
+
+  <footer>
+    <div class="motto motto-pop" title="Psst — click me">Joy and <span>Perseverance</span></div>
+    <p>— Mike Wilson, December 2026</p>
+  </footer>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <div class="box">
+    <button class="close" id="lbClose" aria-label="Close">✕</button>
+    <div id="lbContent"></div>
+  </div>
+</div>
+
+<script>
+const drawer=document.getElementById('statsDrawer'),statsBtn=document.getElementById('statsBtn');
+statsBtn.addEventListener('click',()=>{
+  const open=drawer.classList.toggle('open');
+  statsBtn.setAttribute('aria-expanded',open);
+  drawer.setAttribute('aria-hidden',!open);
+});
+const lb=document.getElementById('lightbox'),lbContent=document.getElementById('lbContent');
+document.querySelectorAll('.ph').forEach(el=>{
+  el.addEventListener('click',()=>{
+    const src=el.dataset.asset,label=el.dataset.label;
+    const img=new Image();
+    img.onload=()=>{lbContent.innerHTML='';img.alt=label;lbContent.appendChild(img);lb.classList.add('open');};
+    img.onerror=()=>{lbContent.innerHTML='<h3>'+label.replace(/^PHOTO: /,'')+'</h3><p style="color:var(--muted)">This photo could not be loaded.</p>';lb.classList.add('open');};
+    img.src=src;
+  });
+});
+document.getElementById('lbClose').addEventListener('click',()=>lb.classList.remove('open'));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('open');});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open');});
+const thankfuls=[
+  "CRITICAL FAILURE! I guess I'm thankful for the new perspective I've gained along my cancer journey.",
+  "Clean water comes out of a tap in my house. Most of human history would find that miraculous, because it is.",
+  "Coffee. It's my morning bookmark: morning's done, work begins. A tiny ritual that tells the day where it starts.",
+  "A shower can reset my whole head. Hot water, five minutes, brain rebooted.",
+  "CC. She's about 15, and she can hear her food bag shake from a dead sleep.",
+  "The people in my corner — family, friends, and everyone who checks in.",
+  "Gilda's Club. Nobody should face cancer alone, and there is a whole building full of people who mean it.",
+  "Wednesday D&D with Megan, Aric, and Voni. I get to be Ms. Froggerthsby for a few hours.",
+  "My dad and my brother. Hanging out and reminiscing is my favorite family activity, and my brother says the silliest things.",
+  "My job is flexible and lets me unplug when I need to. I know how lucky that is.",
+  "Laughter. Dropout, Dimension 20, Smosh, Jet Lag. A good day is a day I laugh.",
+  "Botanical gardens and a free zoo, right here near home. Peaceful places I can just go to.",
+  "That Megan and I got to go back to Hawaii this year, just because we wanted to.",
+  "Building things. Watching an idea turn into a real product in record time still feels like magic.",
+  "Good pizza close to home. Ian's and Glass Nickel both make me happy.",
+  "The body heals. Cuts close, sleep repairs things, and most mornings I wake up a little more put together than I went to bed.",
+  "Memory. I can still stand on that beach in Hawaii in my head whenever I want.",
+  "Hidden gems. A crane foundation, a weird art place in the Dells, a garden I hadn't found yet. Wisconsin keeps surprising me.",
+  "Curiosity. Space, science, how things work. There is always another question, and I get to ask it.",
+  "Megan. Obviously. She is my everything, and starting the day with her is the whole ballgame. That's the natural 20."
+];
+const d20=document.getElementById('d20'),result=document.getElementById('rollResult');
+const cheatList=document.getElementById('cheatList');
+thankfuls.forEach(t=>{const li=document.createElement('li');li.textContent=t;cheatList.appendChild(li);});
+const cheatSheet=document.getElementById('cheatSheet'),cheatBtn=document.getElementById('cheatBtn');
+cheatBtn.addEventListener('click',()=>{
+  const open=cheatSheet.classList.toggle('open');
+  cheatBtn.setAttribute('aria-expanded',open);
+  cheatSheet.setAttribute('aria-hidden',!open);
+  cheatBtn.textContent=open?'Hide cheat sheet':'Cheat sheet';
+});
+let rolling=false;
+document.getElementById('rollBtn').addEventListener('click',()=>{
+  if(rolling)return; rolling=true;
+  d20.classList.add('rolling');
+  result.textContent='Rolling…';
+  let n=0;const iv=setInterval(()=>{d20.textContent=1+Math.floor(Math.random()*20);if(++n>14){
+    clearInterval(iv);d20.classList.remove('rolling');rolling=false;
+    const roll=1+Math.floor(Math.random()*20);d20.textContent=roll;d20.classList.remove('pop');void d20.offsetWidth;d20.classList.add('pop');if(roll===20&&window.__yirConfetti)window.__yirConfetti();
+    const tag=roll===20?'Natural 20! ':roll===1?'Natural 1! ':'';
+    result.textContent=tag+'#'+roll+': '+thankfuls[roll-1];
+    [...cheatList.children].forEach((li,i)=>li.classList.toggle('hit',i===roll-1));
+  }},70);
+});
+</script>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* scroll progress */
+  var bar = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    /* polaroid parallax */
+    if(!reduced){
+      document.querySelectorAll('.polaroid').forEach(function(p){
+        var amt = parseFloat(p.dataset.parallax || 16);
+        p.style.translate = '0 ' + Math.min(h.scrollTop, 600) / 600 * amt + 'px';
+      });
+    }
+  }
+  document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  /* blur-and-rise reveal (never opacity-hidden) */
+  var els = document.querySelectorAll('.card,.day,section h2,.section-sub,.roller,footer');
+  if(reduced || !('IntersectionObserver' in window)){
+    /* leave everything fully visible */
+  } else {
+    els.forEach(function(el,i){ el.classList.add('reveal'); el.style.transitionDelay = (i % 4 * 70) + 'ms'; });
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ var t=e.target; t.classList.add('in'); io.unobserve(t); setTimeout(function(){ t.classList.remove('reveal','in'); t.style.transitionDelay=''; }, 1100); } });
+    }, {threshold:.1});
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  /* tilt toward pointer + shine tracking */
+  if(!reduced && window.matchMedia('(hover: hover)').matches){
+    document.querySelectorAll('.card').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        card.style.transform = 'perspective(900px) rotateY(' + ((x - .5) * 7) + 'deg) rotateX(' + ((.5 - y) * 7) + 'deg) translateY(-5px)';
+        card.style.setProperty('--mx', (x * 100) + '%');
+        card.style.setProperty('--my', (y * 100) + '%');
+      });
+      card.addEventListener('pointerleave', function(){ card.style.transform = ''; });
+    });
+  }
+
+  /* stats count-up when drawer opens */
+  var counted = false;
+  document.getElementById('statsBtn').addEventListener('click', function(){
+    if(counted || reduced) return; counted = true;
+    document.querySelectorAll('.stat b').forEach(function(b){
+      var m = b.textContent.match(/^(\$?)([\d.]+)(.*)$/);
+      if(!m) return;
+      var target = parseFloat(m[2]), dec = (m[2].split('.')[1] || '').length, t0 = null;
+      function step(ts){
+        if(!t0) t0 = ts;
+        var p = Math.min((ts - t0) / 1100, 1);
+        b.textContent = m[1] + (target * (1 - Math.pow(1 - p, 3))).toFixed(dec) + m[3];
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  });
+
+  /* confetti */
+  function confetti(){
+    if(reduced) return;
+    var c = document.createElement('canvas'); c.className = 'confetti';
+    c.width = innerWidth; c.height = innerHeight; document.body.appendChild(c);
+    var ctx = c.getContext('2d');
+    var colors = ['#C5050C','#D97706','#2d6a4f','#f0b429','#FAF7F2'];
+    var parts = Array.from({length:160}, function(){
+      return {x: innerWidth/2 + (Math.random()-.5)*innerWidth*.5, y: innerHeight*.35,
+        vx:(Math.random()-.5)*11, vy:-Math.random()*11-4, s:5+Math.random()*7,
+        r:Math.random()*Math.PI, vr:(Math.random()-.5)*.3,
+        col:colors[Math.floor(Math.random()*colors.length)]};
+    });
+    var t0 = performance.now();
+    (function frame(now){
+      var t = (now - t0) / 1000;
+      ctx.clearRect(0,0,c.width,c.height);
+      parts.forEach(function(p){
+        p.x += p.vx; p.y += p.vy; p.vy += .32; p.r += p.vr;
+        ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.r);
+        ctx.globalAlpha = Math.max(0, 1 - t/2.4); ctx.fillStyle = p.col;
+        ctx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.62); ctx.restore();
+      });
+      if(t < 2.4) requestAnimationFrame(frame); else c.remove();
+    })(t0);
+  }
+  window.__yirConfetti = confetti;
+  document.querySelectorAll('.motto-pop').forEach(function(m){
+    m.addEventListener('click', confetti);
+  });
+
+  /* whole-card / day-tile click opens that photo; links and text selection untouched */
+  document.addEventListener('click', function(e){
+    if(e.target.closest('a')) return;
+    if(window.getSelection && window.getSelection().toString()) return;
+    if(e.target.closest('.ph')) return; /* .ph has its own handler */
+    var day = e.target.closest('.day');
+    var host = day || e.target.closest('.card');
+    if(!host) return;
+    var ph = host.querySelector(':scope > .ph') || host.querySelector('.ph');
+    if(ph) ph.click();
+  });
+  document.querySelectorAll('.ph').forEach(function(ph){
+    ph.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); ph.click(); }
+    });
+  });
+})();
+</script></body>
+</html>
