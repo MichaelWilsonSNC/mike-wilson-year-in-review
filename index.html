@@ -38,7 +38,7 @@ section,.roller{scroll-margin-top:76px}
 .hero h1{font-size:clamp(2.4rem,6vw,4.2rem);margin:.25em 0 .15em}
 .hero p.lede{max-width:680px;margin:0 auto 14px;font-size:1.08rem}
 .motto{font-family:Georgia,serif;font-size:1.6rem;font-weight:700;color:var(--green);margin:22px 0 6px}
-.motto span{color:var(--crimson)}
+.motto span{color:var(--gold)}
 .hardnote{max-width:620px;margin:18px auto 0;padding:14px 18px;border-left:4px solid var(--gold);
   background:#fff8ec;border-radius:0 12px 12px 0;text-align:left}
 .hero .actions{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
@@ -231,7 +231,7 @@ section h2::after{content:"";position:absolute;left:2px;bottom:-7px;height:5px;w
   background:linear-gradient(90deg,var(--gold),var(--crimson));transform:scaleX(0);transform-origin:left;transition:transform .85s .25s cubic-bezier(.2,.8,.25,1)}
 section h2.in::after{transform:scaleX(1)}
 .section-sub{margin-top:16px}
-#perseverance h2{color:var(--crimson);margin-bottom:30px}
+#perseverance h2{color:var(--gold);margin-bottom:30px}
 
 /* Cards */
 .card{transition:box-shadow .35s;will-change:transform}
@@ -292,7 +292,8 @@ section h2.in::after{transform:scaleX(1)}
 .lightbox{backdrop-filter:blur(8px)}
 .lightbox.open .box{animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
 .lightbox img{max-height:78vh;object-fit:contain}
-footer .motto span{color:var(--crimson)}
+footer .motto span{color:var(--gold)}
+.gold-word{color:var(--gold);font-weight:700}
 
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -333,8 +334,8 @@ footer .motto span{color:var(--crimson)}
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8l7 7 7-7" stroke="#f2b04a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
     <div class="marquee" aria-hidden="true"><div class="marquee-track">
-      <span>OAHU <b>✦</b> SIMON <b>✦</b> GILDA'S CLUB <b>✦</b> WEDNESDAY D&amp;D <b>✦</b> HONORARY CAPTAIN <b>✦</b> DELAWARE COAST <b>✦</b> CAPYBARAS <b>✦</b> HOUSE ON THE ROCK <b>✦</b> CRANES <b>✦</b> ACROCATS <b>✦</b> JOY AND PERSEVERANCE <b>✦</b>&nbsp;</span>
-      <span>OAHU <b>✦</b> SIMON <b>✦</b> GILDA'S CLUB <b>✦</b> WEDNESDAY D&amp;D <b>✦</b> HONORARY CAPTAIN <b>✦</b> DELAWARE COAST <b>✦</b> CAPYBARAS <b>✦</b> HOUSE ON THE ROCK <b>✦</b> CRANES <b>✦</b> ACROCATS <b>✦</b> JOY AND PERSEVERANCE <b>✦</b>&nbsp;</span>
+      <span>OAHU <b>✦</b> SIMON <b>✦</b> GILDA'S CLUB <b>✦</b> WEDNESDAY D&amp;D <b>✦</b> HONORARY CAPTAIN <b>✦</b> DELAWARE COAST <b>✦</b> CAPYBARAS <b>✦</b> HOUSE ON THE ROCK <b>✦</b> CRANES <b>✦</b> ACROCATS <b>✦</b> JOY AND <b>PERSEVERANCE</b> <b>✦</b>&nbsp;</span>
+      <span>OAHU <b>✦</b> SIMON <b>✦</b> GILDA'S CLUB <b>✦</b> WEDNESDAY D&amp;D <b>✦</b> HONORARY CAPTAIN <b>✦</b> DELAWARE COAST <b>✦</b> CAPYBARAS <b>✦</b> HOUSE ON THE ROCK <b>✦</b> CRANES <b>✦</b> ACROCATS <b>✦</b> JOY AND <b>PERSEVERANCE</b> <b>✦</b>&nbsp;</span>
     </div></div>
   </div>
 
@@ -641,7 +642,7 @@ footer .motto span{color:var(--crimson)}
         <div class="body"><div class="when">December 2026</div>
           <h3>Still Here</h3>
           <p>Back in the chair, Diet Coke on the table, thumbs up. Joy is
-            half of it, Perseverance is the other. And I'm not done with
+            half of it, <span class="gold-word">Perseverance</span> is the other. And I'm not done with
             either.</p></div>
       </article>
     </div>
